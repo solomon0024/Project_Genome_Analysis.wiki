@@ -4,5 +4,9 @@ _Enterococcus faecium_ (_E. faecium_) is a bacterium present in the normal micro
 
 ![image](https://github.com/solomon0024/Project_Genome_Analysis/assets/164361592/ee346e2d-d624-40e4-a975-6b23e5ff454b)
 
+Figure 1. Genome Analysis 
+
 ![image](https://github.com/solomon0024/Project_Genome_Analysis/assets/164361592/93fbaa9e-9663-47d4-926a-76ea7a33014f)
+
+Figure 2. RNA-Seq Analysis
 
