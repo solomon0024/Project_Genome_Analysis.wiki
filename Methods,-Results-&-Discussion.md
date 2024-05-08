@@ -13,8 +13,12 @@ Flye is a de novo assembler used for assembly of sequencing reads. In this proje
 The Burrows-Wheeler Aligner (BWA) is used for mapping short read sequences to long read sequences. In this project, the output from the flye assembly (assembly.fasta) was mapped against the Illumina short reads by using the bwa-mem algorithm. The results from BWA showed that there were a total of 3,334,544 reads of which 3,333,334 were primary reads. Out of the primary reads 98.89% were mapped correctly and 97.31% was properly paired (Table 3).
 ## Assembly Polishing
 ### Pilon
+Pilon is a bioinformatic tool used to improve draft assemblies by finding differences between an input file of an assembly and read aligned to the input file. In this project, the input for pilon was the assembly.fasta file from the flye assembly and the alignment file from the BWA analysis. The statistics from the pilon analysis reveals that out of the 3,193,902 reads 3,193,164 had no variations observed, 647 had single nucleotide polymorphisms (SNPs), 1 multi-nucleotide polymorphisms (MNPs) and 88 indels (Table 4).
 ## Assembly Evaluation
 ### QUAST
+The quality assessment tool (QUAST) evaluates genome assemblies by measuring different metrics. The output from the pilon analysis was used for QUAST and the statistics showed that it had a total length of 3,193,783 which was slightly less than the flye output. As in the flye output, the QUAST statistics also revealed 12 contigs with the largest contig of length of 1,414,631 followed by 1,362,712 which is also the N50 and an L50 of 2 (Table 5 ).
+### mummerplot
+This tool uses the output from an alignment algorithm, in this case nucmer to generate a dot plot comparing the two aligned sequences. For this project, the assembled and improved pilon.fasta file was used as an input and aligned against an E.faecium 745 sequence data downloaded from NCBI using nucmer. The output was used to build a mummerplot which showed the first two contigs, contig 1 and 2 cover the whole of the genome. Contig 1 is a forward match and is displayed in red whereas contig 2 is a reverse match and is displayed in green (Figure 1).
 ## Annotation
 ### Prokka
 # RNA-SEQ ANALYSIS
