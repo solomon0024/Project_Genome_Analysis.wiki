@@ -1,4 +1,5 @@
 # This section will contain all the methods, results and short discussion for each analysis I have used in this project.
+# GENOME ANALYSIS
 ## Reads Quality control and Reads Preprocessing
 ### FastQC
 The FastQC tool is used to evaluate the quality of our raw high throughput sequencing data. This tool provides a set of analysis such as per base sequence quality, content, GC content, N content & per sequence quality scores and GC content, overrepresented sequences, sequence length distribution and sequence duplication levels. In this project, the paired end reads of our Illumina raw data were analyzed. The results of the summary report of both reads showed that all analysis were normal/correct with a slight difference in the per base sequence quality scores between the reads. In the per base sequence quality, one read had very good quality scores throughout the whole read whereas the second read had a good quality call in the beginning but a reasonable quality score towards the end of the read. This is expected as most sequencing platforms gradually degrade as the run proceeds. 
@@ -16,7 +17,7 @@ The Burrows-Wheeler Aligner (BWA) is used for mapping short read sequences to lo
 ### QUAST
 ## Annotation
 ### Prokka
-# RNA-seq Analysis
+# RNA-SEQ ANALYSIS
 ## RNA Mapping
 ### BWA
 ## Read Counting
