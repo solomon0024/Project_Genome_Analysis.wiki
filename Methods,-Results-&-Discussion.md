@@ -25,9 +25,9 @@ This tool is used to annotate all the relevant genomic features that are present
 # RNA-SEQ ANALYSIS
 ## RNA Mapping
 ### BWA
-In the same manner as in the genome analysis section BWA was used for mapping RNA-seq reads. The bwa mem algorithm was again used with the pilon output (pilon.fasta) and the RNA-Seq data for both the serum and BH. These were run one by one and the resulting .sam files were converted into .bam files for further analysis. 
+In the same manner as in the genome analysis section BWA was used for mapping RNA-seq reads. The bwa mem algorithm was again used with the pilon output (pilon.fasta) and the RNA-Seq data for both the serum and BH. These were run one by one and the resulting .sam files were converted into .bam files for further analysis. The output statistics from BWA show that for the RNA-Seq serum and the RNA-Seq BH all six paired reads had a >99% mapping rate (Table 7).
 ## Read Counting
 ### HTSeq
-The HTSeq tool is used to count reads that map on genomic features/ genes. For this purpose, we use the .gff file generated during prokka without the sequences and the .bam files from the BWA RNA-Seq analysis.
+The HTSeq tool is used to count reads that map on genomic features/ genes. For this purpose, we use the .gff file generated during prokka without the sequences and the .bam files from the BWA RNA-Seq analysis. 
 ## Differential Gene Expression
 ### DESeq
