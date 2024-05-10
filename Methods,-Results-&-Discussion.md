@@ -5,7 +5,8 @@
 The FastQC tool is used to evaluate the quality of our raw high throughput sequencing data. This tool provides a set of analysis such as per base sequence quality, content, GC content, N content & per sequence quality scores and GC content, overrepresented sequences, sequence length distribution and sequence duplication levels. In this project, the paired end reads of our Illumina raw data were analyzed. The results of the summary report of both reads showed that all analysis were normal/correct with a slight difference in the per base sequence quality scores between the reads. In the per base sequence quality, one read had very good quality scores throughout the whole read whereas the second read had a good quality call in the beginning but a reasonable quality score towards the end of the read. This is expected as most sequencing platforms gradually degrade as the run proceeds.
 
 Figure 1 a and b. FastQC results for the forward and reverse Illumina reads.
-
+[fastqc1.pdf](https://github.com/solomon0024/Project_Genome_Analysis/files/15273115/fastqc1.pdf)
+[fastqc2.pdf](https://github.com/solomon0024/Project_Genome_Analysis/files/15273117/fastqc2.pdf)
 
 ### Trimmomatic
 This tool is used to trim and crop Illumina reads and also remove adapters.  In this project, the paired end Illumina reads were analyzed using trimmomatic and showed out of the 1,666,667 read pairs approximately 92.88% passed the quality filtering and trimming, 6.44% had only the forward read passed, 0.38% had only the reverse read survived/passed the quality criteria and 0.29% where both the forward and reverse reads failed to meet the quality criterion (Table 1).
