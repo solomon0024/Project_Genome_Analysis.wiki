@@ -167,3 +167,8 @@ Table 9. HTSeq analysis for the BH and serum conditions.
 The DESeq tool is used to analyze count table, in this case from the HTSeq analysis, to search for differentially expressed genes between the serum and BH conditions. The HTSeq counts result table was used as input for DESeq and provided an output where we visualized the top 10 differentially expressed genes between the serum and BH conditions using a heatmap (Figure 3).
 
 [Rplot.pdf](https://github.com/solomon0024/Project_Genome_Analysis/files/15273010/Rplot.pdf)
+
+# EXTRA ANALYSIS
+## DNA assembly 2
+### spades
+The spades assembler was used for hydrid assembly of Illumina and Nanopore reads. The output contains a scaffolds.fasta file and assembly graphs in different format.
